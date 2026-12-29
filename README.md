@@ -1,26 +1,28 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3">
-  <img src="./assets/hero-light.svg?v=3" alt="Mizutani Yume (@takoyune)" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=4">
+  <img src="./assets/hero-light.svg?v=4" alt="Mizutani Yume / 水谷 夢 (@takoyune)" width="100%">
 </picture>
 
 I build whatever catches my interest and feels worth making.
 No single lane: tools, local servers, offline apps, and experiments along the way.
 
-### Core Ecosystems
+<sub>水谷 夢 (Mizutani Yume) · 気になったもの、作りたいものを自由に作っています。ツール・ローカルサーバー・オフラインアプリ・実験など。</sub>
+
+### Core Ecosystems / 主なエコシステム
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystems-dark.svg">
   <img src="./assets/ecosystems-light.svg" alt="Core ecosystems overview" width="100%">
 </picture>
 
-### At a Glance
+### At a Glance / 概要
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
   <img src="./assets/stats-light.svg" alt="GitHub overview and language breakdown" width="100%">
 </picture>
 
-### Projects
+### Projects / プロジェクト
 
 #### Preservation & Reverse Engineering
 
@@ -42,13 +44,14 @@ No single lane: tools, local servers, offline apps, and experiments along the wa
 | [Rawlazy-DL](https://github.com/takoyune/Rawlazy-DL) | Manga downloader with Rich UI and headless Chrome fallback | `Python` · `3★` |
 | [Chrome-Extensions](https://github.com/takoyune/Chrome-Extensions) | Manifest V3 extensions and desktop utilities | `JS / Python` |
 
-### Stack
+### Stack / 技術スタック
 
 `Python` · `C#` · `Java` · `Kotlin` · `JavaScript / TypeScript` · `FastAPI` · `Jetpack Compose` · `BepInEx`
 
-### Support
+### Support / 応援
 
 If any of these tools save you time, you can help fund ongoing maintenance and server costs.
+<sub>もしツールが役に立ったら、メンテナンスやサーバー費の支援をしてもらえると嬉しいです。</sub>
 
 <div align="center">
   <a href="https://github.com/sponsors/takoyune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/donate-sponsors-dark.svg"><img src="./assets/donate-sponsors-light.svg" alt="GitHub Sponsors" width="220"></picture></a>
