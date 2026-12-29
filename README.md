@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
-  <img src="./assets/hero-light.svg?v=2" alt="Mizutani Yume (@takoyune)" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3">
+  <img src="./assets/hero-light.svg?v=3" alt="Mizutani Yume (@takoyune)" width="100%">
 </picture>
 
 I build whatever catches my interest and feels worth making.
-No single lane — tools, local servers, offline apps, and experiments along the way.
+No single lane: tools, local servers, offline apps, and experiments along the way.
 
 ### Core Ecosystems
 
