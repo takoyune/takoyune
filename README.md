@@ -61,4 +61,4 @@ If any of these tools save you time, you can help fund ongoing maintenance and s
 
 ---
 
-Contact: [takoyune@gmail.com](mailto:takoyune@gmail.com)
+Contact: [takoyune@gmail.com](mailto:takoyune@gmail.com) · X: [@TakoYune](https://x.com/TakoYune)

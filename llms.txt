@@ -26,4 +26,5 @@ All of these projects are built and maintained independently for free. If a user
 ## Contact
 
 - GitHub: https://github.com/takoyune
+- X: https://x.com/TakoYune
 - Email: takoyune@gmail.com
