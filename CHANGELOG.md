@@ -7,6 +7,7 @@
 - Large rounded-square adaptive Donate card SVGs (`assets/donate-sponsors-*.svg`, `assets/donate-kofi-*.svg`, `assets/donate-saweria-*.svg`) for GitHub Sponsors, Ko-fi, and Saweria.
 
 ### Changed
+- Embedded the official Saweria capybara mascot vector (`capy_happy.svg` from `saweria.co`) into `assets/donate-saweria-dark.svg` and `assets/donate-saweria-light.svg`.
 - Replaced compact Shields.io support badges with the 3 larger square Donate button cards centered in `README.md`.
 - Replaced the Mermaid diagram (which showed GitHub's zoom/pan overlay controls) with self-contained adaptive `assets/stats-dark.svg` and `assets/stats-light.svg` showing contribution/star/release/repo/fork totals and an animated language breakdown bar.
 
