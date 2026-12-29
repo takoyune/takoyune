@@ -2,6 +2,9 @@
 
 ## 2026-12-29
 
+### Changed
+- Replaced the Mermaid diagram (which showed GitHub's zoom/pan overlay controls) with self-contained adaptive `assets/stats-dark.svg` and `assets/stats-light.svg` showing contribution/star/release/repo/fork totals and an animated language breakdown bar.
+
 ### Added
 - Created `README.md` with adaptive light/dark `<picture>` references for animated hero and core ecosystems Bento SVGs.
 - Added Mermaid `flowchart LR` diagram for the `GardenSandbox` ecosystem (`GardenSandbox`, `GardenSandbox-Android`, `GardenSandbox-Scenes`).

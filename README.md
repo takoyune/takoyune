@@ -13,14 +13,12 @@ Most projects focus on keeping software, archives, and reading workflows running
   <img src="./assets/ecosystems-light.svg" alt="Core ecosystems overview" width="100%">
 </picture>
 
-```mermaid
-flowchart LR
-    Scenes["GardenSandbox-Scenes (Community .bin Repo)"]
-    PC["GardenSandbox (PC · BepInEx + Server)"]
-    Android["GardenSandbox-Android (Android · Local Server APK)"]
-    Scenes --> PC
-    Scenes --> Android
-```
+### At a Glance
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img src="./assets/stats-light.svg" alt="GitHub overview and language breakdown" width="100%">
+</picture>
 
 ### Projects
 
