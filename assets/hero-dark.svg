@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Mizutani Yume / @takoyune profile banner">
+  <title>Mizutani Yume / @takoyune</title>
+  <defs>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#58a6ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="cardSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2128" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#161b22" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style><![CDATA[
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+    .fade-1 {
+      animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+    }
+    .fade-2 {
+      animation: fadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+    }
+    .fade-3 {
+      animation: fadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+    }
+    .fade-4 {
+      animation: fadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
+    }
+    .accent-draw {
+      stroke-dasharray: 816;
+      stroke-dashoffset: 816;
+      animation: drawLine 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
+    }
+    .status-dot {
+      animation: breathe 3.4s ease-in-out infinite;
+    }
+    .status-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 3.4s ease-out infinite;
+    }
+    .cursor {
+      animation: blink 1.15s steps(1, end) infinite;
+    }
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes drawLine {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+    @keyframes breathe {
+      0%, 100% {
+        opacity: 1;
+      }
+      50% {
+        opacity: 0.45;
+      }
+    }
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.9);
+        opacity: 0.55;
+      }
+      70%, 100% {
+        transform: scale(2.4);
+        opacity: 0;
+      }
+    }
+    @keyframes blink {
+      0%, 49% {
+        opacity: 1;
+      }
+      50%, 100% {
+        opacity: 0;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fade-1, .fade-2, .fade-3, .fade-4,
+      .accent-draw, .status-dot, .status-ring, .cursor {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+        stroke-dashoffset: 0;
+      }
+      .status-ring {
+        opacity: 0;
+      }
+    }
+  ]]></style>
+
+  <!-- Outer frame -->
+  <rect x="0.5" y="0.5" width="879" height="183" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <!-- Inner editorial surface -->
+  <rect x="10" y="10" width="860" height="164" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <rect x="10" y="10" width="860" height="44" rx="8" fill="url(#cardSheen)"/>
+
+  <!-- Top-left status -->
+  <g class="fade-1">
+    <circle class="status-ring" cx="35" cy="34" r="3.5" fill="none" stroke="#3fb950" stroke-width="1"/>
+    <circle class="status-dot" cx="35" cy="34" r="3.5" fill="#3fb950"/>
+    <text x="47" y="37.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.18em" fill="#3fb950">ACTIVE</text>
+  </g>
+
+  <!-- Top-right subtle Japanese mark -->
+  <g class="fade-1">
+    <text x="846" y="38" text-anchor="end" class="sans" font-size="13" font-weight="400" letter-spacing="0.2em" fill="#e6edf3" opacity="0.16">橋門 · 夢</text>
+  </g>
+
+  <!-- Main identity title -->
+  <g class="fade-2">
+    <text x="32" y="88" class="sans">
+      <tspan font-size="34" font-weight="700" letter-spacing="-0.025em" fill="#e6edf3">Mizutani Yume</tspan>
+      <tspan font-size="22" font-weight="300" fill="#6e7681" dx="10">/</tspan>
+      <tspan font-size="22" font-weight="400" letter-spacing="-0.01em" fill="#8b949e" dx="8">@takoyune</tspan>
+    </text>
+  </g>
+
+  <!-- Tagline -->
+  <g class="fade-3">
+    <text x="32" y="114" class="sans" font-size="14" font-weight="400" fill="#8b949e">Preservation tools, local private servers, and offline-first utilities.</text>
+  </g>
+
+  <!-- Animated thin accent rule -->
+  <line x1="32" y1="128" x2="848" y2="128" stroke="#21262d" stroke-width="1"/>
+  <line class="accent-draw" x1="32" y1="128" x2="848" y2="128" stroke="url(#accentLine)" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Bottom mini terminal cue pill -->
+  <g class="fade-4">
+    <rect x="32" y="139" width="816" height="25" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="0.8"/>
+    <text x="44" y="155" class="mono" font-size="11.5">
+      <tspan fill="#58a6ff" font-weight="600">$</tspan>
+      <tspan fill="#e6edf3" dx="6">focus --active</tspan>
+      <tspan fill="#6e7681" dx="10">→</tspan>
+      <tspan fill="#8b949e" dx="10">GardenSandbox  ·  GarEx  ·  asmr.one-downloader  ·  Hashimon</tspan>
+      <tspan class="cursor" fill="#58a6ff" dx="5">▍</tspan>
+    </text>
+  </g>
+</svg>
