@@ -9,6 +9,7 @@
 - Large rounded-square adaptive Donate card SVGs (`assets/donate-sponsors-*.svg`, `assets/donate-kofi-*.svg`, `assets/donate-saweria-*.svg`) for GitHub Sponsors, Ko-fi, and Saweria.
 
 ### Changed
+- Refined hero SVGs and `README.md` into a sharper editorial JP + EN layout (`Mizutani Yume 水谷 夢`, `NO.01 · 水谷夢`, numbered `01` to `05` section headers).
 - Added subtle bilingual English + Japanese headings, intro line, and support note in `README.md`, and updated the hero SVG mark to `水谷 夢 · 橋門`.
 - Updated profile tagline and intro in `README.md`, `assets/hero-dark.svg`, and `assets/hero-light.svg` to reflect building interesting projects without being boxed into a single niche.
 - Embedded the official Saweria capybara mascot vector (`capy_happy.svg` from `saweria.co`) into `assets/donate-saweria-dark.svg` and `assets/donate-saweria-light.svg`.

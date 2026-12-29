@@ -116,21 +116,22 @@
 
   <!-- Top-right subtle Japanese mark -->
   <g class="fade-1">
-    <text x="846" y="38" text-anchor="end" class="sans" font-size="13" font-weight="400" letter-spacing="0.2em" fill="#e6edf3" opacity="0.2">水谷 夢 · 橋門</text>
+    <text x="846" y="38" text-anchor="end" class="mono" font-size="11" font-weight="500" letter-spacing="0.24em" fill="#8b949e" opacity="0.72">NO.01 · 水谷夢</text>
   </g>
 
   <!-- Main identity title -->
   <g class="fade-2">
     <text x="32" y="88" class="sans">
       <tspan font-size="34" font-weight="700" letter-spacing="-0.025em" fill="#e6edf3">Mizutani Yume</tspan>
-      <tspan font-size="22" font-weight="300" fill="#6e7681" dx="10">/</tspan>
-      <tspan font-size="22" font-weight="400" letter-spacing="-0.01em" fill="#8b949e" dx="8">@takoyune</tspan>
+      <tspan font-size="24" font-weight="500" fill="#58a6ff" dx="12">水谷 夢</tspan>
+      <tspan font-size="18" font-weight="300" fill="#6e7681" dx="10">/</tspan>
+      <tspan font-size="18" font-weight="400" letter-spacing="-0.01em" fill="#8b949e" dx="8">@takoyune</tspan>
     </text>
   </g>
 
   <!-- Tagline -->
   <g class="fade-3">
-    <text x="32" y="114" class="sans" font-size="14" font-weight="400" fill="#8b949e">Building whatever catches my interest: tools, servers, apps, and experiments.</text>
+    <text x="32" y="114" class="sans" font-size="13.5" font-weight="400" fill="#8b949e">Building whatever sparks curiosity · 作りたいものを、自由に。</text>
   </g>
 
   <!-- Animated thin accent rule -->
