@@ -51,26 +51,11 @@ Most projects focus on keeping software, archives, and reading workflows running
 If any of these tools save you time, you can help fund ongoing maintenance and server costs.
 
 <div align="center">
-  <a href="https://github.com/sponsors/takoyune">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/donate-sponsors-dark.svg">
-      <img src="./assets/donate-sponsors-light.svg" alt="GitHub Sponsors" width="220">
-    </picture>
-  </a>
+  <a href="https://github.com/sponsors/takoyune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/donate-sponsors-dark.svg"><img src="./assets/donate-sponsors-light.svg" alt="GitHub Sponsors" width="220"></picture></a>
   &nbsp;&nbsp;
-  <a href="https://ko-fi.com/takoyune">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/donate-kofi-dark.svg">
-      <img src="./assets/donate-kofi-light.svg" alt="Ko-fi" width="220">
-    </picture>
-  </a>
+  <a href="https://ko-fi.com/takoyune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/donate-kofi-dark.svg"><img src="./assets/donate-kofi-light.svg" alt="Ko-fi" width="220"></picture></a>
   &nbsp;&nbsp;
-  <a href="https://saweria.co/takoyune">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/donate-saweria-dark.svg">
-      <img src="./assets/donate-saweria-light.svg" alt="Saweria" width="220">
-    </picture>
-  </a>
+  <a href="https://saweria.co/takoyune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/donate-saweria-dark.svg?v=2"><img src="./assets/donate-saweria-light.svg?v=2" alt="Saweria" width="220"></picture></a>
 </div>
 <!-- Note: Double-check the Ko-fi and Saweria handles if different from `takoyune`. -->
 
