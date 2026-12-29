@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" alt="Mizutani Yume (@takoyune)" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
+  <img src="./assets/hero-light.svg?v=2" alt="Mizutani Yume (@takoyune)" width="100%">
 </picture>
 
-I build preservation tools, local private servers, offline-first Android apps, and async media utilities.
-Most projects focus on keeping software, archives, and reading workflows running locally without external dependencies.
+I build whatever catches my interest and feels worth making.
+No single lane — tools, local servers, offline apps, and experiments along the way.
 
 ### Core Ecosystems
 
