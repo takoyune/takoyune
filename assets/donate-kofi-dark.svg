@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" width="220" height="120" role="img" aria-label="Ko-fi">
+  <style><![CDATA[
+    .card { fill: #161b22; stroke: #30363d; stroke-width: 1; }
+    .accent-ring { fill: #58a6ff; fill-opacity: 0.14; stroke: #58a6ff; stroke-opacity: 0.35; stroke-width: 1; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #e6edf3; }
+    .sub { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11px; fill: #8b949e; }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="219" height="119" rx="14" class="card"/>
+  <rect x="86" y="20" width="48" height="44" rx="12" class="accent-ring"/>
+  <path d="M99 35h17a2 2 0 0 1 2 2v1.5h1.5a4 4 0 0 1 0 8H118v1a4.5 4.5 0 0 1-4.5 4.5h-10A4.5 4.5 0 0 1 99 47.5V35zm19 5.5v4h1.5a2 2 0 0 0 0-4H118z" fill="#58a6ff"/>
+  <path d="M108.5 47.2l-.7-.6c-2.2-1.9-3.6-3.2-3.6-4.7 0-1.2 1-2.2 2.2-2.2.8 0 1.5.4 2.1 1 .6-.6 1.3-1 2.1-1 1.2 0 2.2 1 2.2 2.2 0 1.5-1.4 2.8-3.6 4.7l-.7.6z" fill="#161b22"/>
+  <text x="110" y="86" text-anchor="middle" class="title">Ko-fi</text>
+  <text x="110" y="103" text-anchor="middle" class="sub">ko-fi.com/takoyune</text>
+</svg>

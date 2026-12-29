@@ -2,7 +2,12 @@
 
 ## 2026-12-29
 
+### Added
+- Daily auto-update workflow (`.github/workflows/update-stats.yml`) and zero-dependency Python generator (`scripts/update_stats.py`) to keep `assets/stats-dark.svg` and `assets/stats-light.svg` synced automatically via `GITHUB_TOKEN`.
+- Large rounded-square adaptive Donate card SVGs (`assets/donate-sponsors-*.svg`, `assets/donate-kofi-*.svg`, `assets/donate-saweria-*.svg`) for GitHub Sponsors, Ko-fi, and Saweria.
+
 ### Changed
+- Replaced compact Shields.io support badges with the 3 larger square Donate button cards centered in `README.md`.
 - Replaced the Mermaid diagram (which showed GitHub's zoom/pan overlay controls) with self-contained adaptive `assets/stats-dark.svg` and `assets/stats-light.svg` showing contribution/star/release/repo/fork totals and an animated language breakdown bar.
 
 ### Added
