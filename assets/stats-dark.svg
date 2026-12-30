@@ -40,24 +40,23 @@
 
   <rect x="0.5" y="0.5" width="879" height="127" rx="10" class="card"/>
 
-  <!-- Top metrics row -->
   <g class="fade">
-    <text x="32" y="38" class="val">437</text>
+    <text x="32" y="38" class="val">843</text>
     <text x="32" y="56" class="lbl">CONTRIBUTIONS</text>
 
     <line x1="176" y1="22" x2="176" y2="58" class="divider"/>
 
-    <text x="208" y="38" class="val">70</text>
+    <text x="208" y="38" class="val">72</text>
     <text x="208" y="56" class="lbl">STARS</text>
 
     <line x1="336" y1="22" x2="336" y2="58" class="divider"/>
 
-    <text x="368" y="38" class="val">39</text>
+    <text x="368" y="38" class="val">43</text>
     <text x="368" y="56" class="lbl">RELEASES</text>
 
     <line x1="504" y1="22" x2="504" y2="58" class="divider"/>
 
-    <text x="536" y="38" class="val">16</text>
+    <text x="536" y="38" class="val">17</text>
     <text x="536" y="56" class="lbl">PUBLIC REPOS</text>
 
     <line x1="688" y1="22" x2="688" y2="58" class="divider"/>
@@ -66,7 +65,6 @@
     <text x="720" y="56" class="lbl">FORKS</text>
   </g>
 
-  <!-- Language bar (816px total width from x=32 to x=848) -->
   <defs>
     <clipPath id="bar-clip">
       <rect x="32" y="76" width="816" height="8" rx="4"/>
@@ -74,43 +72,29 @@
   </defs>
   <rect x="32" y="76" width="816" height="8" rx="4" class="bar-bg"/>
   <g clip-path="url(#bar-clip)" class="bar-anim">
-    <!-- Python 57.2% = 467px -->
-    <rect x="32" y="76" width="467" height="8" fill="#3572A5"/>
-    <!-- JavaScript 19.8% = 162px -->
-    <rect x="499" y="76" width="162" height="8" fill="#f1e05a"/>
-    <!-- C# 8.9% = 73px -->
-    <rect x="661" y="76" width="73" height="8" fill="#178600"/>
-    <!-- Java 3.5% = 29px -->
-    <rect x="734" y="76" width="29" height="8" fill="#b07219"/>
-    <!-- TypeScript 2.4% = 20px -->
-    <rect x="763" y="76" width="20" height="8" fill="#3178c6"/>
-    <!-- Kotlin 1.4% = 11px -->
-    <rect x="783" y="76" width="11" height="8" fill="#A97BFF"/>
-    <!-- Other (HTML/CSS/Shell) 6.8% = 54px -->
+    <rect x="32" y="76" width="461" height="8" fill="#3572A5"/>
+    <rect x="493" y="76" width="162" height="8" fill="#f1e05a"/>
+    <rect x="655" y="76" width="76" height="8" fill="#178600"/>
+    <rect x="731" y="76" width="32" height="8" fill="#b07219"/>
+    <rect x="763" y="76" width="19" height="8" fill="#3178c6"/>
+    <rect x="782" y="76" width="12" height="8" fill="#A97BFF"/>
     <rect x="794" y="76" width="54" height="8" fill="#6e7681"/>
   </g>
 
-  <!-- Compact language legend -->
   <g class="fade" transform="translate(32, 106)">
     <circle cx="4" cy="-4" r="4" fill="#3572A5"/>
-    <text x="14" y="0" class="legend">Python <tspan class="legend-val">57.2%</tspan></text>
-
-    <circle cx="122" cy="-4" r="4" fill="#f1e05a"/>
-    <text x="132" y="0" class="legend">JavaScript <tspan class="legend-val">19.8%</tspan></text>
-
-    <circle cx="264" cy="-4" r="4" fill="#178600"/>
-    <text x="274" y="0" class="legend">C# <tspan class="legend-val">8.9%</tspan></text>
-
+    <text x="14" y="0" class="legend">Python <tspan class="legend-val">56.5%</tspan></text>
+    <circle cx="121" cy="-4" r="4" fill="#f1e05a"/>
+    <text x="131" y="0" class="legend">JavaScript <tspan class="legend-val">19.8%</tspan></text>
+    <circle cx="237" cy="-4" r="4" fill="#178600"/>
+    <text x="247" y="0" class="legend">C# <tspan class="legend-val">9.3%</tspan></text>
     <circle cx="354" cy="-4" r="4" fill="#b07219"/>
-    <text x="364" y="0" class="legend">Java <tspan class="legend-val">3.5%</tspan></text>
-
-    <circle cx="452" cy="-4" r="4" fill="#3178c6"/>
-    <text x="462" y="0" class="legend">TypeScript <tspan class="legend-val">2.4%</tspan></text>
-
-    <circle cx="584" cy="-4" r="4" fill="#A97BFF"/>
-    <text x="594" y="0" class="legend">Kotlin <tspan class="legend-val">1.4%</tspan></text>
-
-    <circle cx="696" cy="-4" r="4" fill="#6e7681"/>
-    <text x="706" y="0" class="legend">Other <tspan class="legend-val">6.8%</tspan></text>
+    <text x="364" y="0" class="legend">Java <tspan class="legend-val">3.9%</tspan></text>
+    <circle cx="470" cy="-4" r="4" fill="#3178c6"/>
+    <text x="480" y="0" class="legend">TypeScript <tspan class="legend-val">2.4%</tspan></text>
+    <circle cx="587" cy="-4" r="4" fill="#A97BFF"/>
+    <text x="597" y="0" class="legend">Kotlin <tspan class="legend-val">1.4%</tspan></text>
+    <circle cx="703" cy="-4" r="4" fill="#6e7681"/>
+    <text x="713" y="0" class="legend">Other <tspan class="legend-val">6.7%</tspan></text>
   </g>
 </svg>
