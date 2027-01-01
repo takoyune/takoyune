@@ -41,17 +41,17 @@
   <rect x="0.5" y="0.5" width="879" height="127" rx="10" class="card"/>
 
   <g class="fade">
-    <text x="32" y="38" class="val">850</text>
+    <text x="32" y="38" class="val">862</text>
     <text x="32" y="56" class="lbl">CONTRIBUTIONS</text>
 
     <line x1="176" y1="22" x2="176" y2="58" class="divider"/>
 
-    <text x="208" y="38" class="val">62</text>
+    <text x="208" y="38" class="val">63</text>
     <text x="208" y="56" class="lbl">STARS</text>
 
     <line x1="336" y1="22" x2="336" y2="58" class="divider"/>
 
-    <text x="368" y="38" class="val">40</text>
+    <text x="368" y="38" class="val">43</text>
     <text x="368" y="56" class="lbl">RELEASES</text>
 
     <line x1="504" y1="22" x2="504" y2="58" class="divider"/>
@@ -72,25 +72,25 @@
   </defs>
   <rect x="32" y="76" width="816" height="8" rx="4" class="bar-bg"/>
   <g clip-path="url(#bar-clip)" class="bar-anim">
-    <rect x="32" y="76" width="476" height="8" fill="#3572A5"/>
-    <rect x="508" y="76" width="167" height="8" fill="#f1e05a"/>
-    <rect x="675" y="76" width="85" height="8" fill="#178600"/>
-    <rect x="760" y="76" width="20" height="8" fill="#3178c6"/>
+    <rect x="32" y="76" width="470" height="8" fill="#3572A5"/>
+    <rect x="502" y="76" width="164" height="8" fill="#f1e05a"/>
+    <rect x="666" y="76" width="84" height="8" fill="#178600"/>
+    <rect x="750" y="76" width="30" height="8" fill="#3178c6"/>
     <rect x="780" y="76" width="12" height="8" fill="#A97BFF"/>
     <rect x="792" y="76" width="56" height="8" fill="#6e7681"/>
   </g>
 
   <g class="fade" transform="translate(32, 106)">
     <circle cx="4" cy="-4" r="4" fill="#3572A5"/>
-    <text x="14" y="0" class="legend">Python <tspan class="legend-val">58.3%</tspan></text>
+    <text x="14" y="0" class="legend">Python <tspan class="legend-val">57.6%</tspan></text>
     <circle cx="140" cy="-4" r="4" fill="#f1e05a"/>
-    <text x="150" y="0" class="legend">JavaScript <tspan class="legend-val">20.4%</tspan></text>
+    <text x="150" y="0" class="legend">JavaScript <tspan class="legend-val">20.1%</tspan></text>
     <circle cx="276" cy="-4" r="4" fill="#178600"/>
-    <text x="286" y="0" class="legend">C# <tspan class="legend-val">10.4%</tspan></text>
+    <text x="286" y="0" class="legend">C# <tspan class="legend-val">10.2%</tspan></text>
     <circle cx="412" cy="-4" r="4" fill="#3178c6"/>
-    <text x="422" y="0" class="legend">TypeScript <tspan class="legend-val">2.4%</tspan></text>
+    <text x="422" y="0" class="legend">TypeScript <tspan class="legend-val">3.7%</tspan></text>
     <circle cx="548" cy="-4" r="4" fill="#A97BFF"/>
-    <text x="558" y="0" class="legend">Kotlin <tspan class="legend-val">1.5%</tspan></text>
+    <text x="558" y="0" class="legend">Kotlin <tspan class="legend-val">1.4%</tspan></text>
     <circle cx="684" cy="-4" r="4" fill="#6e7681"/>
     <text x="694" y="0" class="legend">Other <tspan class="legend-val">6.9%</tspan></text>
   </g>
