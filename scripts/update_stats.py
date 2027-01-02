@@ -114,10 +114,16 @@ def render_svg(stats: dict, theme: str) -> str:
     if theme == "dark":
         card_fill, stroke, bar_bg = "#161b22", "#30363d", "#21262d"
         val_fill, lbl_fill = "#e6edf3", "#8b949e"
+        foil_op, gloss_color, gloss_op = "0.20", "#ffffff", "0.14"
+        border_op = "0.65"
+        spark_color = "#ffffff"
         colors = LANG_COLORS_DARK
     else:
         card_fill, stroke, bar_bg = "#f6f8fa", "#d0d7de", "#eaeef2"
         val_fill, lbl_fill = "#1f2328", "#59636e"
+        foil_op, gloss_color, gloss_op = "0.18", "#ffffff", "0.55"
+        border_op = "0.55"
+        spark_color = "#8250df"
         colors = LANG_COLORS_LIGHT
 
     bar_x = 32
@@ -148,8 +154,46 @@ def render_svg(stats: dict, theme: str) -> str:
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 128" width="100%" role="img" aria-label="GitHub overview and language breakdown">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="127" rx="10"/>
+    </clipPath>
+    <clipPath id="bar-clip">
+      <rect x="32" y="76" width="816" height="8" rx="4"/>
+    </clipPath>
+    <linearGradient id="holo-foil" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#ff7ab6" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ff7ab6" stop-opacity="{foil_op}"/>
+      <stop offset="40%" stop-color="#ffd966" stop-opacity="{foil_op}"/>
+      <stop offset="56%" stop-color="#56f0d0" stop-opacity="{foil_op}"/>
+      <stop offset="74%" stop-color="#6cb6ff" stop-opacity="{foil_op}"/>
+      <stop offset="88%" stop-color="#c297ff" stop-opacity="{foil_op}"/>
+      <stop offset="100%" stop-color="#c297ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="holo-gloss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{gloss_color}" stop-opacity="0"/>
+      <stop offset="42%" stop-color="{gloss_color}" stop-opacity="{gloss_op}"/>
+      <stop offset="58%" stop-color="{gloss_color}" stop-opacity="{gloss_op}"/>
+      <stop offset="100%" stop-color="{gloss_color}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="holo-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7ab6" stop-opacity="{border_op}"/>
+      <stop offset="30%" stop-color="#ffd966" stop-opacity="{border_op}"/>
+      <stop offset="60%" stop-color="#56f0d0" stop-opacity="{border_op}"/>
+      <stop offset="85%" stop-color="#6cb6ff" stop-opacity="{border_op}"/>
+      <stop offset="100%" stop-color="#c297ff" stop-opacity="{border_op}"/>
+    </linearGradient>
+  </defs>
   <style><![CDATA[
     .card {{ fill: {card_fill}; stroke: {stroke}; stroke-width: 1; }}
+    .holo-rim {{
+      fill: none;
+      stroke: url(#holo-border);
+      stroke-width: 1.5;
+      stroke-dasharray: 280 1720;
+      stroke-dashoffset: 0;
+      animation: rimTrace 6.5s linear infinite;
+    }}
     .divider {{ stroke: {stroke}; stroke-width: 1; }}
     .bar-bg {{ fill: {bar_bg}; }}
     .val {{
@@ -179,15 +223,61 @@ def render_svg(stats: dict, theme: str) -> str:
       transform: scaleX(0);
       animation: growX 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
     }}
+    .foil-sweep {{
+      animation: foilMove 5.2s ease-in-out infinite;
+    }}
+    .gloss-sweep {{
+      animation: glossMove 5.2s ease-in-out infinite;
+    }}
+    .sparkle-1 {{ animation: twinkle 2.8s ease-in-out 0.2s infinite; transform-box: fill-box; transform-origin: center; }}
+    .sparkle-2 {{ animation: twinkle 3.3s ease-in-out 1.4s infinite; transform-box: fill-box; transform-origin: center; }}
+    .sparkle-3 {{ animation: twinkle 2.6s ease-in-out 2.1s infinite; transform-box: fill-box; transform-origin: center; }}
     @keyframes fadeIn {{ to {{ opacity: 1; }} }}
     @keyframes growX {{ to {{ transform: scaleX(1); }} }}
+    @keyframes foilMove {{
+      0% {{ transform: translateX(-460px) skewX(-24deg); opacity: 0; }}
+      18% {{ opacity: 1; }}
+      55% {{ transform: translateX(960px) skewX(-24deg); opacity: 1; }}
+      72%, 100% {{ transform: translateX(960px) skewX(-24deg); opacity: 0; }}
+    }}
+    @keyframes glossMove {{
+      0% {{ transform: translateX(-340px) skewX(-24deg); opacity: 0; }}
+      22% {{ opacity: 1; }}
+      52% {{ transform: translateX(1020px) skewX(-24deg); opacity: 1; }}
+      68%, 100% {{ transform: translateX(1020px) skewX(-24deg); opacity: 0; }}
+    }}
+    @keyframes rimTrace {{
+      from {{ stroke-dashoffset: 0; }}
+      to {{ stroke-dashoffset: -2000; }}
+    }}
+    @keyframes twinkle {{
+      0%, 100% {{ opacity: 0; transform: scale(0.4) rotate(0deg); }}
+      50% {{ opacity: 0.85; transform: scale(1.1) rotate(25deg); }}
+    }}
     @media (prefers-reduced-motion: reduce) {{
       .fade {{ opacity: 1; animation: none; }}
       .bar-anim {{ transform: scaleX(1); animation: none; }}
+      .foil-sweep, .gloss-sweep, .holo-rim, .sparkle-1, .sparkle-2, .sparkle-3 {{
+        animation: none;
+        opacity: 0;
+      }}
     }}
   ]]></style>
 
   <rect x="0.5" y="0.5" width="879" height="127" rx="10" class="card"/>
+
+  <!-- Holographic foil + glossy diagonal tilt sheen -->
+  <g clip-path="url(#card-clip)">
+    <rect class="foil-sweep" x="0" y="-20" width="420" height="170" fill="url(#holo-foil)"/>
+    <rect class="gloss-sweep" x="0" y="-20" width="120" height="170" fill="url(#holo-gloss)"/>
+    <!-- Subtle card sparkles -->
+    <path class="sparkle-1" d="M150 22 l1.8 4.2 4.2 1.8 -4.2 1.8 -1.8 4.2 -1.8 -4.2 -4.2 -1.8 4.2 -1.8z" fill="{spark_color}"/>
+    <path class="sparkle-2" d="M482 32 l1.5 3.5 3.5 1.5 -3.5 1.5 -1.5 3.5 -1.5 -3.5 -3.5 -1.5 3.5 -1.5z" fill="{spark_color}"/>
+    <path class="sparkle-3" d="M826 24 l1.8 4.2 4.2 1.8 -4.2 1.8 -1.8 4.2 -1.8 -4.2 -4.2 -1.8 4.2 -1.8z" fill="{spark_color}"/>
+  </g>
+
+  <!-- Animated prismatic border trace -->
+  <rect x="0.75" y="0.75" width="878.5" height="126.5" rx="10" class="holo-rim"/>
 
   <g class="fade">
     <text x="32" y="38" class="val">{stats["contributions"]}</text>
@@ -214,11 +304,6 @@ def render_svg(stats: dict, theme: str) -> str:
     <text x="720" y="56" class="lbl">FORKS</text>
   </g>
 
-  <defs>
-    <clipPath id="bar-clip">
-      <rect x="32" y="76" width="816" height="8" rx="4"/>
-    </clipPath>
-  </defs>
   <rect x="32" y="76" width="816" height="8" rx="4" class="bar-bg"/>
   <g clip-path="url(#bar-clip)" class="bar-anim">
 {chr(10).join(bar_rects)}

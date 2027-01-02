@@ -36,8 +36,8 @@ Tools, local servers, offline apps, and experiments built purely out of curiosit
 ### `02` At a Glance · 概要
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img src="./assets/stats-light.svg" alt="GitHub overview and language breakdown" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=2">
+  <img src="./assets/stats-light.svg?v=2" alt="GitHub overview and language breakdown" width="100%">
 </picture>
 
 ### `03` Stack · 技術スタック

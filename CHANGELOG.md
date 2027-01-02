@@ -3,6 +3,7 @@
 ## 2027-01-02
 
 ### Changed
+- Added holographic trading-card foil shine (diagonal rainbow sheen, gloss sweep, twinkling sparkles, and prismatic border trace) to `assets/stats-dark.svg`, `assets/stats-light.svg`, and `scripts/update_stats.py` so daily auto-updates keep the effect.
 - Reordered project cards so `asmr.one-downloader` appears first and `GardenSandbox-Scenes` sits in the bottom row.
 - Removed all Markdown project tables in `README.md` and replaced them with a 2-column grid of clickable, animated dark/light SVG project cards (`assets/card-*.svg`).
 - Upgraded `assets/hero-dark.svg` and `assets/hero-light.svg` with a subtle sweeping sheen highlight and flowing accent pulse animation.
