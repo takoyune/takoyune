@@ -41,7 +41,7 @@
   <rect x="0.5" y="0.5" width="879" height="127" rx="10" class="card"/>
 
   <g class="fade">
-    <text x="32" y="38" class="val">862</text>
+    <text x="32" y="38" class="val">865</text>
     <text x="32" y="56" class="lbl">CONTRIBUTIONS</text>
 
     <line x1="176" y1="22" x2="176" y2="58" class="divider"/>
@@ -51,7 +51,7 @@
 
     <line x1="336" y1="22" x2="336" y2="58" class="divider"/>
 
-    <text x="368" y="38" class="val">43</text>
+    <text x="368" y="38" class="val">44</text>
     <text x="368" y="56" class="lbl">RELEASES</text>
 
     <line x1="504" y1="22" x2="504" y2="58" class="divider"/>
@@ -86,7 +86,7 @@
     <circle cx="140" cy="-4" r="4" fill="#f1e05a"/>
     <text x="150" y="0" class="legend">JavaScript <tspan class="legend-val">20.1%</tspan></text>
     <circle cx="276" cy="-4" r="4" fill="#178600"/>
-    <text x="286" y="0" class="legend">C# <tspan class="legend-val">10.2%</tspan></text>
+    <text x="286" y="0" class="legend">C# <tspan class="legend-val">10.3%</tspan></text>
     <circle cx="412" cy="-4" r="4" fill="#3178c6"/>
     <text x="422" y="0" class="legend">TypeScript <tspan class="legend-val">3.7%</tspan></text>
     <circle cx="548" cy="-4" r="4" fill="#A97BFF"/>
