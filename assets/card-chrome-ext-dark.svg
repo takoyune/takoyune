@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 56" width="100%" role="img" aria-label="Chrome-Extensions">
+  <style><![CDATA[
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .fade { opacity: 0; animation: fadeIn 0.5s ease-out 0.6s forwards; }
+    .dot { animation: pulse 3.2s ease-in-out 0.4s infinite; }
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade { opacity: 1; animation: none; }
+      .dot { animation: none; }
+    }
+  ]]></style>
+  <g class="fade">
+    <rect x="0.5" y="0.5" width="863" height="55" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle class="dot" cx="22" cy="28" r="4" fill="#58a6ff"/>
+    <text x="34" y="33" class="sans" font-size="15" font-weight="700" fill="#e6edf3">Chrome-Extensions</text>
+    <text x="196" y="32" class="sans" font-size="12.5" fill="#8b949e">Manifest V3 extensions and desktop tools (YouTube, Fanbox, web translate, VLC).</text>
+    <rect x="706" y="18" width="62" height="20" rx="6" fill="#21262d" stroke="#30363d" stroke-width="0.9"/>
+    <text x="737" y="32" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">JS / Py</text>
+    <text x="822" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#6e7681">1★ · 1 rel</text>
+    <text x="844" y="32" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#58a6ff">↗</text>
+  </g>
+</svg>

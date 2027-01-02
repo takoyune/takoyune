@@ -5,7 +5,6 @@
 ## Active Projects
 
 - [GardenSandbox](https://github.com/takoyune/GardenSandbox): Local sandbox server, dual-source `.bin` scene sync, and BepInEx redirect plugin (C#).
-- [GardenSandbox-Android](https://github.com/takoyune/GardenSandbox-Android): Standalone local private server APK, API spec, and embedded Java server (Java).
 - [GardenSandbox-Scenes](https://github.com/takoyune/GardenSandbox-Scenes): Community episode `.bin` scene repository.
 - [GarEx](https://github.com/takoyune/GarEx): Modern visual novel resource library and CLI inspired by GARbro (Python, C#).
 - [asmr.one-downloader](https://github.com/takoyune/asmr.one-downloader): Async CLI/TUI downloader with resumable chunks, tagging, and built-in player (Python, TypeScript).

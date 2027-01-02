@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-02
+
+### Changed
+- Removed all Markdown project tables in `README.md` and replaced them with a 2-column grid of clickable, animated dark/light SVG project cards (`assets/card-*.svg`).
+- Upgraded `assets/hero-dark.svg` and `assets/hero-light.svg` with a subtle sweeping sheen highlight and flowing accent pulse animation.
+- Synced project stats and list to live GitHub repos (removed `GardenSandbox-Android`, which is no longer public; updated `GardenSandbox` to `13★ / 28 releases`, `asmr.one-downloader` to `31★ / 10 releases`, `GarEx` to `4★ / 5 releases`).
+- Removed unused `assets/ecosystems-dark.svg` and `assets/ecosystems-light.svg`.
+
 ## 2026-12-29
 
 ### Added

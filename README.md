@@ -1,18 +1,37 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=5">
-  <img src="./assets/hero-light.svg?v=5" alt="Mizutani Yume / 水谷 夢 (@takoyune)" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=6">
+  <img src="./assets/hero-light.svg?v=6" alt="Mizutani Yume / 水谷 夢 (@takoyune)" width="100%">
 </picture>
 
 **No fixed lane. / ジャンルに縛られない開発。**
 Tools, local servers, offline apps, and experiments built purely out of curiosity.
 <sub>気になったもの、本当に作りたいものを、そのまま形にしています。</sub>
 
-### `01` Core Ecosystems · 主なエコシステム
+### `01` Projects · プロジェクト
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystems-dark.svg">
-  <img src="./assets/ecosystems-light.svg" alt="Core ecosystems overview" width="100%">
-</picture>
+<div align="center">
+  <a href="https://github.com/takoyune/GardenSandbox"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-gardensandbox-dark.svg"><img src="./assets/card-gardensandbox-light.svg" alt="GardenSandbox" width="49%"></picture></a>
+  <a href="https://github.com/takoyune/GardenSandbox-Scenes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-gardensandbox-scenes-dark.svg"><img src="./assets/card-gardensandbox-scenes-light.svg" alt="GardenSandbox-Scenes" width="49%"></picture></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/takoyune/GarEx"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-garex-dark.svg"><img src="./assets/card-garex-light.svg" alt="GarEx" width="49%"></picture></a>
+  <a href="https://github.com/takoyune/asmr.one-downloader"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-asmr-dl-dark.svg"><img src="./assets/card-asmr-dl-light.svg" alt="asmr.one-downloader" width="49%"></picture></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/takoyune/Hashimon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-hashimon-dark.svg"><img src="./assets/card-hashimon-light.svg" alt="Hashimon" width="49%"></picture></a>
+  <a href="https://github.com/takoyune/TeleVault"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-televault-dark.svg"><img src="./assets/card-televault-light.svg" alt="TeleVault" width="49%"></picture></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/takoyune/NarrativeOS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-narrativeos-dark.svg"><img src="./assets/card-narrativeos-light.svg" alt="NarrativeOS" width="49%"></picture></a>
+  <a href="https://github.com/takoyune/Rawlazy-DL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rawlazy-dl-dark.svg"><img src="./assets/card-rawlazy-dl-light.svg" alt="Rawlazy-DL" width="49%"></picture></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/takoyune/Chrome-Extensions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-chrome-ext-dark.svg"><img src="./assets/card-chrome-ext-light.svg" alt="Chrome-Extensions" width="99%"></picture></a>
+</div>
 
 ### `02` At a Glance · 概要
 
@@ -21,33 +40,11 @@ Tools, local servers, offline apps, and experiments built purely out of curiosit
   <img src="./assets/stats-light.svg" alt="GitHub overview and language breakdown" width="100%">
 </picture>
 
-### `03` Projects · プロジェクト
+### `03` Stack · 技術スタック
 
-#### Preservation & Reverse Engineering
+`Python` · `C#` · `Kotlin` · `JavaScript / TypeScript` · `FastAPI` · `Jetpack Compose` · `BepInEx`
 
-| Project | Description | Details |
-| :--- | :--- | :--- |
-| [GardenSandbox](https://github.com/takoyune/GardenSandbox) | Local sandbox server, dual-source `.bin` scene sync, and BepInEx redirect plugin | `C#` · `23 releases` |
-| [GardenSandbox-Android](https://github.com/takoyune/GardenSandbox-Android) | Standalone local private server APK, API spec, and embedded Java server | `Java` · `13★` |
-| [GardenSandbox-Scenes](https://github.com/takoyune/GardenSandbox-Scenes) | Community episode `.bin` scene repository | `9★` · `3 forks` |
-| [GarEx](https://github.com/takoyune/GarEx) | Modern visual novel resource library and CLI inspired by GARbro | `Python / C#` · `5 releases` |
-
-#### Media, Reading & Offline Utilities
-
-| Project | Description | Details |
-| :--- | :--- | :--- |
-| [asmr.one-downloader](https://github.com/takoyune/asmr.one-downloader) | Async CLI/TUI downloader with resumable chunks, tagging, and built-in player | `Python / TS` · `31★` |
-| [Hashimon](https://github.com/takoyune/Hashimon) | Offline Android APK installer powered by Shizuku; zero root, internet, or storage perms | `Kotlin` |
-| [TeleVault](https://github.com/takoyune/TeleVault) | Self-hosted zero-trust private cloud using Telegram as backend | `JS / Python` |
-| [NarrativeOS](https://github.com/takoyune/NarrativeOS) | Local toolkit for managing, scraping, and compiling Light Novels into EPUBs | `JS / Python` |
-| [Rawlazy-DL](https://github.com/takoyune/Rawlazy-DL) | Manga downloader with Rich UI and headless Chrome fallback | `Python` · `3★` |
-| [Chrome-Extensions](https://github.com/takoyune/Chrome-Extensions) | Manifest V3 extensions and desktop utilities | `JS / Python` |
-
-### `04` Stack · 技術スタック
-
-`Python` · `C#` · `Java` · `Kotlin` · `JavaScript / TypeScript` · `FastAPI` · `Jetpack Compose` · `BepInEx`
-
-### `05` Support · 応援
+### `04` Support · 応援
 
 If any of these tools save you time, you can help fund ongoing maintenance and server costs.
 <sub>もしツールが役に立ったら、メンテナンスやサーバー費の支援をしてもらえると嬉しいです。</sub>
@@ -59,7 +56,6 @@ If any of these tools save you time, you can help fund ongoing maintenance and s
   &nbsp;&nbsp;
   <a href="https://saweria.co/takoyune"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/donate-saweria-dark.svg?v=2"><img src="./assets/donate-saweria-light.svg?v=2" alt="Saweria" width="220"></picture></a>
 </div>
-<!-- Note: Double-check the Ko-fi and Saweria handles if different from `takoyune`. -->
 
 ---
 
